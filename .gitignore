@@ -1,0 +1,43 @@
+# .gitignore for AI Kernel
+
+# Build artifacts
+/build/
+/isofiles/
+/target/
+*.o
+*.bin
+*.iso
+*.img
+*.elf
+
+# Rust
+Cargo.lock
+**/*.rs.bk
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.fleet/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+
+# Documentation artifacts (generated)
+*.resolved
+
+# QEMU related
+qemu.log
+serial.log

@@ -1,0 +1,23 @@
+[package]
+name = "kernel"
+version = "0.1.0"
+edition = "2021"
+authors = ["AI Kernel Team"]
+
+[dependencies]
+spin = "0.9"
+bitflags = "2.4"
+x86_64 = "0.15"
+
+[lib]
+crate-type = ["staticlib"]
+
+[[bin]]
+name = "kernel"
+path = "src/main.rs"
+
+[profile.dev]
+panic = "abort"
+
+[profile.release]
+panic = "abort"
